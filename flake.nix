@@ -9,8 +9,7 @@
 
     import-tree.url = "github:vic/import-tree";
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-    # Excludes x86_64-darwin.
-    systems.url = "github:ink-splatters/nix-systems";
+    systems.url = "github:nix-systems/default";
   };
 
   nixConfig = {

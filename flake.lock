@@ -61,16 +61,16 @@
     },
     "systems": {
       "locked": {
-        "lastModified": 1772905812,
+        "lastModified": 1791244623,
         "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
-        "owner": "ink-splatters",
-        "repo": "nix-systems",
-        "rev": "29e147264c82178afdbd7c83d5429bd0925f8883",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
-        "owner": "ink-splatters",
-        "repo": "nix-systems",
+        "owner": "nix-systems",
+        "repo": "default",
         "type": "github"
       }
     }
